@@ -40,4 +40,8 @@ jobs:
             fi
           done
 
-      - name:
+      - name: Upload APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: Android-APKs
+          path: built_apks/*.apk
