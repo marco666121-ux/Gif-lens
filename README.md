@@ -1,74 +1,185 @@
-# GIF Lens
+<a id="readme-top"></a>
 
+<div align="center">
 
+<!-- HERO BANNER -->
+<a href="https://github.com/marco666121-ux/Gif-lens">
+  <img src="./assets/readme/01-hero-banner.png" alt="GIF Lens — Circle any Instagram GIF to get its exact GIPHY search name, by hani mohd" width="100%" />
+</a>
 
+<br /><br />
 
+<!-- CURATED BADGE BAR -->
+<p align="center">
+  <a href="https://github.com/marco666121-ux/Gif-lens/actions">
+    <img src="https://img.shields.io/github/actions/workflow/status/marco666121-ux/Gif-lens/main.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=APK%20Build&color=00FF99&labelColor=141419" alt="GitHub Actions APK Build" />
+  </a>
+  <img src="https://img.shields.io/badge/Version-v3.2.0-00CCFF?style=for-the-badge&labelColor=141419" alt="Version 3.2.0" />
+  <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-9933FF?style=for-the-badge&logo=android&logoColor=white&labelColor=141419" alt="Android 8.0+" />
+  <img src="https://img.shields.io/badge/Kotlin-2.0.21-FF6666?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=141419" alt="Kotlin 2.0.21" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-FFF35C?style=for-the-badge&logo=jetpackcompose&logoColor=black&labelColor=141419" alt="Jetpack Compose Material 3" />
+  <img src="https://img.shields.io/badge/Created%20by-hani%20mohd-141419?style=for-the-badge&color=141419&labelColor=000000" alt="Created by hani mohd" />
+</p>
 
+<!-- ABOVE-THE-FOLD QUICK ACTIONS -->
+<p align="center">
+  <a href="https://github.com/marco666121-ux/Gif-lens/actions"><strong>Download Latest APK</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/marco666121-ux/Gif-lens/issues/new?labels=bug">Report Bug</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/marco666121-ux/Gif-lens/issues/new?labels=enhancement">Request Feature</a>
+  &nbsp;·&nbsp;
+  <a href="./CONTRIBUTING.md">Contributing</a>
+</p>
 
-**Circle any GIF on Instagram (or any Android app) and copy its exact GIPHY search name in seconds.**
+<!-- VISUAL TECH STACK ICONS -->
+<p align="center">
+  <a href="#build-and-architecture">
+    <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,githubactions,git&theme=dark" alt="Built with Kotlin, Android Studio, GitHub Actions, and Git" />
+  </a>
+</p>
 
-*Created by **hani mohd***
+</div>
 
----
+<!-- COLLAPSIBLE TABLE OF CONTENTS -->
+<details>
+  <summary><strong>Table of Contents</strong></summary>
+  <ol>
+    <li><a href="#why-gif-lens">Why GIF Lens</a></li>
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#install-and-setup">Install &amp; 1-Minute Setup</a></li>
+    <li><a href="#build-and-architecture">Build &amp; Architecture</a></li>
+    <li><a href="#privacy-and-scorecard">Privacy Model &amp; Health Scorecard</a></li>
+    <li><a href="#faq-and-roadmap">FAQ &amp; Roadmap</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
+  </ol>
+</details>
 
-## Features
+<br />
 
-- **Circle-to-Search Instant Capture** — Draw a quick circle around any GIF in Instagram comments without leaving the app. Powered by Android Accessibility (`takeScreenshot()`) for instant capture with zero screen-share popups.
-- **Two Ways to Launch**
-  - **Floating Pop-Up Button** — Toggle a movable floating button on or off over any app.
-  - **Notification Bar Quick Settings Tile** — Add a one-tap **GIF Lens** tile right next to Wi-Fi and Flashlight (supports one-tap system add on Android 13+).
-- **AI + GIPHY Verification** — Reads the circled frame with Gemini vision models, cross-checks search terms with the GIPHY API, copies the top match in one tap, and includes a **Search in Google Lens** fallback.
-- **Custom Overlay Editor & Image Zoom** — Use the default pixel-art magnifying glass logo or pick any image from your gallery. Pinch-to-zoom or adjust image zoom (`50%–250%`), size (`40–96 dp`), opacity (`20%–100%`), shape (`Circle`, `Squircle`, `Pill`), and border style (`Logo` multicolor rainbow, Mint, Cyan, Purple, Coral, or Dark).
-- **Liquid Glass UI & Animations** — Pitch-black canvas layered with translucent Liquid Glass panels, logo-spectrum buttons, a spring-animated floating capsule bottom bar, shimmer loading skeletons, and swipe-to-delete search history.
-- **4-Page Visual Setup Pager** — Interactive animated demos guide first-time users through **Appear on Top**, **Instant Capture**, and **Notification Bar Tile** setup before entering the app.
+<img src="./assets/readme/divider.png" alt="" width="100%" />
 
----
+<!-- WHY GIF LENS -->
+<a id="why-gif-lens"></a>
 
-## Installation & Setup
+<div align="center">
+  <img src="./assets/readme/06-problem-vs-solution.png" alt="Why GIF Lens — Without GIF Lens vs With GIF Lens" width="100%" />
+</div>
 
-1. Open the **Actions** tab in this repository, select the latest successful **Build APKs** workflow run, and download the APK artifact.
-2. Install the APK on your Android device (Android 8.0+ required; Android 11+ recommended for instant Accessibility capture).
-3. Launch **GIF Lens** and follow the 4-page visual setup guide:
-   - **Page 1:** See how Circle-to-Search works.
-   - **Page 2:** Tap **Enable Pop-Up Permission** and toggle **GIF Lens** on under *Appear on top*.
-   - **Page 3:** Tap **Enable Instant Capture** and turn on **GifLens Instant Capture** under *Accessibility → Installed apps*.
-     > **Android 13+ / Samsung One UI note:** If the Accessibility toggle is greyed out for a sideloaded APK, open *Settings → Apps → GIF Lens → ⋮ (top right) → Allow restricted settings*, then return to Accessibility and turn it on.
-   - **Page 4:** Tap **Add to Notification Bar** to place the **GIF Lens** tile in Quick Settings.
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
 
----
+<img src="./assets/readme/divider.png" alt="" width="100%" />
 
-## Building with GitHub Actions
+<!-- HOW IT WORKS -->
+<a id="how-it-works"></a>
 
-This repository compiles the Android APK automatically using GitHub Actions (`.github/workflows/main.yml`):
+<div align="center">
+  <img src="./assets/readme/02-how-it-works.png" alt="How GIF Lens Works — Trigger, Circle, Copy" width="100%" />
+</div>
 
-1. Replace `GifLens-Android.zip` in the root of the repository with an updated archive.
-2. Commit the change to `main` — GitHub Actions unzips the project, sets up JDK 17 + Android SDK (`compileSdk 34`), and builds the APK.
-3. Download the compiled APK from the completed workflow run under **Actions**.
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
 
----
+<img src="./assets/readme/divider.png" alt="" width="100%" />
 
-## Tech Stack & Project Structure
+<!-- FEATURES BENTO -->
+<a id="features"></a>
 
-- **Language & UI:** Kotlin 2.0.21, Jetpack Compose (`compose-bom:2024.09.03`), Material 3
-- **Minimum / Target SDK:** `minSdk 26` / `targetSdk 34` / `compileSdk 34`
+<div align="center">
+  <img src="./assets/readme/03-features-bento.png" alt="GIF Lens Features — Zero-Popup Capture, Two Ways to Trigger, Custom Overlay Image Zoom, Pitch-Black Liquid Glass UI, Visual Setup Demos, Instant Copy & History" width="100%" />
+</div>
 
-```text
-app/src/main/java/tech/opena/giflens/
-├── MainActivity.kt             # 4-page setup pager, Finder, Style & Zoom editor, History
-├── CaptureOverlayActivity.kt   # Circle-to-search canvas, shimmer loader & GIPHY result sheet
-├── LiquidGlassComponents.kt    # Liquid Glass panels, rainbow buttons, toggles, sliders & tab bar
-├── InteractiveDemos.kt         # Animated visual phone mockups for setup & home cards
-├── GifAccessibilityService.kt  # Zero-popup instant screen capture service
-├── GifBubbleService.kt         # Customizable floating overlay bubble & foreground notification
-├── GifQuickTileService.kt      # Android Quick Settings notification bar tile
-├── GifFinderEngine.kt          # Gemini vision fallback chain + GIPHY Search API verification
-├── GifLensTokens.kt            # Centralized color, spacing, radius & spring motion tokens
-├── GifLensStore.kt             # Local preferences, custom bubble image & history storage
-└── SecretVault.kt              # Obfuscated credential loader
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
+
+<img src="./assets/readme/divider.png" alt="" width="100%" />
+
+<!-- INSTALL AND SETUP -->
+<a id="install-and-setup"></a>
+
+<div align="center">
+  <img src="./assets/readme/04-install-and-setup.png" alt="Install and 1-Minute Setup Guide for GIF Lens APK" width="100%" />
+</div>
+
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
+
+<img src="./assets/readme/divider.png" alt="" width="100%" />
+
+<!-- BUILD AND ARCHITECTURE -->
+<a id="build-and-architecture"></a>
+
+<div align="center">
+  <img src="./assets/readme/05-build-and-architecture.png" alt="GIF Lens Build Pipeline and Android Architecture" width="100%" />
+</div>
+
+<details>
+  <summary><strong>Interactive Architecture Diagram &amp; Local Build Commands</strong></summary>
+
+<br />
+
+```mermaid
+flowchart LR
+    A["Floating Pop-Up or<br/>Notification Bar Tile"] --> B["GifLensAccessibilityService<br/>(Instant Screen Capture)"]
+    B --> C["LassoOverlayManager<br/>(Rainbow Lasso Crop)"]
+    C --> D["GeminiVisionClient<br/>(Visual GIF Recognition)"]
+    D --> E["GiphySearchClient<br/>(Exact GIPHY Keyword Match)"]
+    E --> F["ResultSheetOverlay<br/>(1-Tap Copy + Local History)"]
 ```
 
----
+```bash
+# Clone & build locally (Android Studio / Gradle 8.9 / JDK 17)
+git clone https://github.com/marco666121-ux/Gif-lens.git
+cd Gif-lens
+./gradlew assembleDebug
+```
 
-## Author
+> **Note:** GitHub Actions (`.github/workflows/main.yml`) compiles `app-debug.apk` automatically on every push to `main` — no local Android Studio setup required.
 
-Built by **hani mohd** ([@marco666121-ux](https://www.google.com/search?q=https://github.com/marco666121-ux/Gif-lens)).
+</details>
+
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
+
+<img src="./assets/readme/divider.png" alt="" width="100%" />
+
+<!-- PRIVACY & HEALTH SCORECARD -->
+<a id="privacy-and-scorecard"></a>
+
+<div align="center">
+  <img src="./assets/readme/07-privacy-and-scorecard.png" alt="GIF Lens Security & Privacy Model and Repository Health Scorecard" width="100%" />
+</div>
+
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
+
+<img src="./assets/readme/divider.png" alt="" width="100%" />
+
+<!-- FAQ & ROADMAP -->
+<a id="faq-and-roadmap"></a>
+
+<div align="center">
+  <img src="./assets/readme/08-faq-and-roadmap.png" alt="GIF Lens Frequently Asked Questions and Roadmap" width="100%" />
+</div>
+
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
+
+<img src="./assets/readme/divider.png" alt="" width="100%" />
+
+<!-- ACKNOWLEDGMENTS -->
+<a id="acknowledgments"></a>
+
+<details>
+  <summary><strong>Acknowledgments &amp; Contributing</strong></summary>
+  <br />
+  <ul>
+    <li>Built with <strong>Kotlin</strong>, <strong>Jetpack Compose</strong>, <strong>Material 3</strong>, and <strong>Android Accessibility / Quick Settings APIs</strong>.</li>
+    <li>Powered by <strong>GIPHY</strong> search verification and visual recognition.</li>
+    <li>Want to report a bug or suggest a feature? Read <a href="./CONTRIBUTING.md">CONTRIBUTING.md</a> or open an issue.</li>
+  </ul>
+</details>
+
+<br />
+
+<!-- FOOTER BANNER -->
+<div align="center">
+  <a href="#readme-top">
+    <img src="./assets/readme/09-footer-banner.png" alt="GIF Lens — Created by hani mohd" width="100%" />
+  </a>
+</div>
